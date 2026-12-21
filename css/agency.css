@@ -10,7 +10,7 @@ body {
 }
 
 .text-muted {
-    color: #777;
+    color: #51605a;
 }
 
 .text-primary {
@@ -35,14 +35,14 @@ a.active {
 }
 
 a {
-    color: #ff4c4c;
+    color: #c21607;
 }
 
 a:hover,
 a:focus,
 a:active,
 a.active {
-    color: #99cc99;
+    color: #4a0903;
 }
 
 h1,
@@ -54,6 +54,7 @@ h6 {
     text-transform: uppercase;
     font-family: Josefin Sans,"Helvetica Neue",Helvetica,Arial,sans-serif;
     font-weight: 400;
+    color: #367d5e;
 }
 
 .img-centered {
@@ -61,7 +62,7 @@ h6 {
 }
 
 .bg-light-gray {
-    background-color: #f7f7f7;
+    background-color:#f0f3f2;
 }
 
 .bg-darkest-gray {
@@ -69,12 +70,12 @@ h6 {
 }
 
 .btn-primary {
-    border-color: #b2d8b2;
+    border-color: #3fa479;
     text-transform: uppercase;
     font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;
     font-weight: 700;
     color: #fff;
-    background-color: #b2d8b2;
+    background-color: #3fa479;
 }
 
 .btn-primary:hover,
@@ -136,7 +137,7 @@ fieldset[disabled] .btn-primary.active {
 .open .dropdown-toggle.btn-xl {
     border-color: #7fbf7f;
     color: #fff;
-    background-color: #b2d8b2;
+    background-color: #3fa479;
 }
 
 .btn-xl:active,
@@ -160,12 +161,12 @@ fieldset[disabled] .btn-xl:active,
 .btn-xl.disabled.active,
 .btn-xl[disabled].active,
 fieldset[disabled] .btn-xl.active {
-    border-color: #b2d8b2;
-    background-color: #b2d8b2;
+    border-color: #3fa479;
+    background-color: #3fa479;
 }
 
 .btn-xl .badge {
-    color: #b2d8b2;
+    color: #3fa479;
     background-color: #fff;
 }
 
@@ -176,14 +177,14 @@ fieldset[disabled] .btn-xl.active {
 
 .navbar-default .navbar-brand {
     font-family: "Kaushan Script","Helvetica Neue",Helvetica,Arial,cursive;
-    color: #b2d8b2;
+    color: #3fa479;
 }
 
 .navbar-default .navbar-brand:hover,
 .navbar-default .navbar-brand:focus,
 .navbar-default .navbar-brand:active,
 .navbar-default .navbar-brand.active {
-    color: #b2d8b2;
+    color: #3fa479;
 }
 
 .navbar-default .navbar-collapse {
@@ -191,8 +192,8 @@ fieldset[disabled] .btn-xl.active {
 }
 
 .navbar-default .navbar-toggle {
-    border-color: #b2d8b2;
-    background-color: #b2d8b2;
+    border-color: #3fa479;
+    background-color: #3fa479;
 }
 
 .navbar-default .navbar-toggle .icon-bar {
@@ -201,7 +202,7 @@ fieldset[disabled] .btn-xl.active {
 
 .navbar-default .navbar-toggle:hover,
 .navbar-default .navbar-toggle:focus {
-    background-color: #b2d8b2;
+    background-color: #3fa479;
 }
 
 .navbar-default .nav li a {
@@ -209,25 +210,25 @@ fieldset[disabled] .btn-xl.active {
     font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;
     font-weight: 400;
     letter-spacing: 1px;
-    color: #b2d8b2;
+    color: #3fa479;
 }
 
 .navbar-default .nav li a:hover,
 .navbar-default .nav li a:focus {
     outline: 0;
-    color: #b2d8b2;
+    color: #3fa479;
 }
 
 .navbar-default .navbar-nav>.active>a {
     border-radius: 0;
     color: #fff;
-    background-color: #b2d8b2;
+    background-color: #3fa479;
 }
 
 .navbar-default .navbar-nav>.active>a:hover,
 .navbar-default .navbar-nav>.active>a:focus {
     color: #fff;
-    background-color: #b2d8b2;
+    background-color: #3fa479;
 }
 
 @media(min-width:768px) {
@@ -663,7 +664,7 @@ section h3.section-subheading {
     border: 7px solid #f1f1f1;
     border-radius: 100%;
     text-align: center;
-    color:#b2d8b2;
+    color:#3fa479;
     background-color: #fff;
 }
 
@@ -671,6 +672,7 @@ section h3.section-subheading {
     margin-top: 12px;
     font-size: 10px;
     line-height: 14px;
+    
 }
 
 .timeline>li.timeline-inverted>.timeline-panel {
@@ -699,7 +701,7 @@ section h3.section-subheading {
 
 .timeline .timeline-heading h4 {
     margin-top: 0;
-    color: inherit;
+   color: #213f32;
 }
 
 .timeline .timeline-heading h4.subheading {
