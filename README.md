@@ -1,10 +1,15 @@
 # Vanessa Knoppke-Wetzel's Current Portfolio site (2026 onward)
 vkwcarto.github.io showcases Vanessa's active work and past work, spanning her 15+ career. She is an expert in a wide range of things that have become part of her career - cartographer, GIS analyst, geospatial solutions app and tool builder, storyteller, community builder and connection, operations, marketing, and so much more.
 
-Vanessa Knoppke-Wetzel's new Portfolio site as of 04/28/2026. Last updated December 2026 with partial update, pending updates coming soon.
+
 
 ------------
-Vanessa Knoppke-Wetzel's portfolio site is now vkwcarto.github.io and is no longer vknoppkewetzel.github.io.
+
+
+
+
+
+Vanessa Knoppke-Wetzel's portfolio site is now vkwcarto.github.io (as of 04/28/2026) and is no longer vknoppkewetzel.github.io.
 
 For those who are curious - why move away from the vknoppkewetzel Github portfolio site I had for so long?
 
